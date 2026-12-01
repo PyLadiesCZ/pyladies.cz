@@ -734,3 +734,13 @@
   date: 2026-11-07
   time: sobota 8:30 – 18:00
   place: *fi-muni
+
+- name: Opakování po začátečnickém kurzu
+  materials: https://naucse.python.cz/2026/brno-podzim-utery/
+  registration:
+    url: https://forms.gle/rmzVPYRRetScD68m7
+    end: 2027-01-05
+  start: 2027-01-12
+  end: 2027-01-26
+  time: úterky 18:00 – 20:00
+  place: *fi-muni
